@@ -10,9 +10,9 @@ A relational database application designed to manage the full lifecycle of Clien
 * **Oracle APEX Interface:** Developed a user-friendly frontend (App ID: 12334) allowing non-technical users to interact with the database securely.
 
 ## Repository Structure
-* **`/src/schema/database_install.sql`**: Contains the DDL (Data Definition Language) for creating tables and the DML (Data Manipulation Language) for triggers and constraints.
-* **`/src/export/job_tracker_apex_export.sql`**: The full Oracle APEX application export file, ready for import into an Oracle Workspace.
-* **`/docs/system_documentation.pdf`**: Documentation of the process, as well as explanations of the code and use cases.
+* **`/database/schema/database_install.sql`**: Contains the DDL (Data Definition Language) for creating tables and the DML (Data Manipulation Language) for triggers and constraints.
+* **`/database/exports/job_tracker_apex_export.sql`**: The full Oracle APEX application export file, ready for import into an Oracle Workspace.
+* **`/system_documentation.pdf`**: Documentation of the process, as well as explanations of the code and use cases.
 
 ## Technologies Used
 * **Database:** Oracle Database (SQL, PL/SQL)
